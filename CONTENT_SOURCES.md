@@ -13,6 +13,6 @@ Reviewed 2026-10-30. All featured repositories are public. Only the three projec
 
 The screenshot is an unmodified project image. Its sample account, dates, traffic values, and graph are part of the original screenshot, not portfolio statistics or live data. A caption also explains this in the project dialog.
 
-The globe, wordmark, favicon, and profile banner are original SVG artwork for this redesign. The globe is decorative, not a visualization of network traffic or project architecture.
+The ASCII globe, node topology, polyglot preview, ray-marched mark, wordmark, favicon, and profile banner are original artwork for this redesign. They are decorative illustrations, not visualizations of real network traffic, nodes, or project architecture, and the topology and polyglot figures are captioned as illustrations. The traffic sparkline is random decoration. The neofetch "Uptime" counts the current visit only, and "Terminal" reflects the visitor's own window size. The diff lines in the approach section are illustrative code written for the page, not excerpts from any project.
 
 Project descriptions describe documented project capabilities. The portfolio does not assert sole authorship, employment, seniority, specific contributions, performance outcomes, or ownership of PasarGuard projects.

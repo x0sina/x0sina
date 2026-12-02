@@ -1,4 +1,4 @@
-<a href="https://x0sina.com"><img src="./public/assets/profile-banner.svg" alt="Sina — Interfaces for a freer internet. TypeScript, open source, and digital freedom." width="100%" /></a>
+<a href="https://x0sina.com"><img src="./public/assets/profile-banner.svg" alt="A terminal window reading: Sina — Interfaces for a freer internet. TypeScript, open source, and digital freedom." width="100%" /></a>
 
 <br />
 
