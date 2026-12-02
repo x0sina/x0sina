@@ -1,4 +1,4 @@
-# Sina portfolio
+# x0sina portfolio
 
 The React portfolio and GitHub profile share a graphite, cream, and mint identity, presented as a terminal session you scroll through. The profile entry point is `README.md`; the website entry point is `src/main.tsx`.
 

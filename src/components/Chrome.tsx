@@ -16,10 +16,10 @@ export function TitleBar({ active, theme, onTheme, onShell }: { active: SectionI
   const path = active === "top" ? "~" : `~/${active}`
   return (
     <header className="titlebar">
-      <a className="tb-brand" href="#top" aria-label="Sina — back to top"><Mark /><span>x0sina</span></a>
+      <a className="tb-brand" href="#top" aria-label="x0sina — back to top"><Mark /><span>x0sina</span></a>
       <div className="tb-title" aria-live="off">
         <span className="tb-dots" aria-hidden="true"><i /><i /><i /></span>
-        <span className="tb-path"><span className="sh-dim">sina@x0sina:</span><span key={path} className="tb-dir">{path}</span></span>
+        <span className="tb-path"><span className="sh-dim">x0sina@x0sina:</span><span key={path} className="tb-dir">{path}</span></span>
         <span className="tb-meta sh-dim" aria-hidden="true"> — zsh — {size}</span>
       </div>
       <div className="tb-actions">

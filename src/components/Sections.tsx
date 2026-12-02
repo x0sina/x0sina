@@ -13,7 +13,7 @@ const flag = (t: string) => "--" + t.toLowerCase().replace(/[^a-z0-9]+/g, "-").r
 /* ════════════════════════════════ 00 · boot / hero ════════════════════════════════ */
 
 const BOOT = [
-  ["OK", "mounted /home/sina"],
+  ["OK", "mounted /home/x0sina"],
   ["OK", "started typescript.service"],
   ["OK", "reached target open-source.target"],
   ["OK", "started network-freedom.service"],
@@ -60,7 +60,7 @@ export function Hero({ onShell }: { onShell: () => void }) {
               <span className="t-net">{ready ? <Scramble text="internet" delay={380} duration={650} /> : " "}<span className="accent">.</span></span>
             </span>
           </h1>
-          <p className="hero-lede">I’m <b>Sina</b>, a TypeScript developer turning complex systems into thoughtful digital experiences. Built with purpose. Shared with everyone.</p>
+          <p className="hero-lede">I’m <b>x0sina</b>, a TypeScript developer turning complex systems into thoughtful digital experiences. Built with purpose. Shared with everyone.</p>
           <div className="hero-actions">
             <a className="btn btn-primary" href="#work"><span className="btn-k">↵</span> explore my work</a>
             <a className="btn" href={links.github} target="_blank" rel="noreferrer">github <span aria-hidden="true">↗</span></a>
@@ -246,7 +246,7 @@ export function About() {
         <ScrollPrompt path="~/about" cmd="cat README.md" />
         <div className="readme" ref={word}>
           <div className="readme-copy">
-            <h2 id="about-title" className="out section-title" style={css({ "--d": 0 })}>Hey, I’m <em>Sina</em><span className="accent">.</span></h2>
+            <h2 id="about-title" className="out section-title" style={css({ "--d": 0 })}>Hey, I’m <em>x0sina</em><span className="accent">.</span></h2>
             <p className="out big" style={css({ "--d": 1 })}>I build at the intersection of <mark>TypeScript, open source, and network freedom.</mark> I’m drawn to tools that give people more control, and interfaces that make powerful things feel simple.</p>
             <p className="out" style={css({ "--d": 2 })}>My toolkit spans the interface and the infrastructure behind it. The common thread: clear thinking, purposeful design, and code that’s worth sharing.</p>
           </div>
@@ -258,10 +258,9 @@ export function About() {
         <div className="neofetch out" style={css({ "--d": 0 })}>
           <pre className="nf-logo" aria-hidden="true">{LOGO}</pre>
           <dl className="nf-info">
-            <div className="nf-title"><span className="accent">sina</span>@<span className="accent">x0sina</span></div>
+            <div className="nf-title"><span className="accent">x0sina</span>@<span className="accent">x0sina</span></div>
             <div className="nf-rule" aria-hidden="true">──────────────</div>
             {[
-              ["Name", "Sina"],
               ["Handle", "@x0sina"],
               ["Shell", "TypeScript"],
               ["Focus", "interfaces · open source · network freedom"],
@@ -336,14 +335,14 @@ export function Footer() {
         </div>
       </div>
       <div className="foot-row">
-        <a className="foot-brand" href="#top" aria-label="Back to top"><Mark /> sina<span className="accent">.</span></a>
+        <a className="foot-brand" href="#top" aria-label="Back to top"><Mark /> x0sina<span className="accent">.</span></a>
         <span className="foot-note">Thoughtfully built. Open by design.</span>
         <nav className="foot-links" aria-label="Elsewhere">
           <a href={links.github} target="_blank" rel="noreferrer">GitHub ↗</a>
           <a href={links.telegram} target="_blank" rel="noreferrer">Telegram ↗</a>
           <a href="#top">↑ top</a>
         </nav>
-        <span className="foot-copy">© {new Date().getFullYear()} Sina</span>
+        <span className="foot-copy">© {new Date().getFullYear()} x0sina</span>
       </div>
     </footer>
   )

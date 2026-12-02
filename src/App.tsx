@@ -99,7 +99,7 @@ export function App() {
         <DialogContent className="palette" aria-describedby="palette-desc" onCloseAutoFocus={e => { if (handoff.current) { e.preventDefault(); handoff.current = false } }}>
           <DialogTitle className="sr-only">Shell</DialogTitle>
           <DialogDescription id="palette-desc" className="sr-only">Type a command such as help, ls, cd work, or theme light. Press Escape to close.</DialogDescription>
-          <div className="term-bar" aria-hidden="true"><span className="dots"><i /><i /><i /></span><span>sina@x0sina — zsh</span><span><kbd>esc</kbd></span></div>
+          <div className="term-bar" aria-hidden="true"><span className="dots"><i /><i /><i /></span><span>x0sina@x0sina — zsh</span><span><kbd>esc</kbd></span></div>
           <Shell actions={paletteActions} autoFocus label="Shell command" />
         </DialogContent>
       </Dialog>

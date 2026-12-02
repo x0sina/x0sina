@@ -2,7 +2,7 @@ import { useLayoutEffect, useRef } from "react"
 import { enter, prefersReduced, useTrack } from "../lib/scroll"
 
 export function PS1({ path = "~" }: { path?: string }) {
-  return <span className="ps1" aria-hidden="true"><span className="ps1-user">sina@x0sina</span><span className="ps1-sep">:</span><span className="ps1-path">{path}</span><span className="ps1-sep">$</span> </span>
+  return <span className="ps1" aria-hidden="true"><span className="ps1-user">x0sina@x0sina</span><span className="ps1-sep">:</span><span className="ps1-path">{path}</span><span className="ps1-sep">$</span> </span>
 }
 
 /**

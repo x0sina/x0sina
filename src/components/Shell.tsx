@@ -74,7 +74,7 @@ export function Shell({ actions, autoFocus, intro = true, label = "Interactive t
       case "help": case "?":
         return push(echo, out(<div className="sh-grid">{Object.entries(COMMANDS).map(([k, v]) => <div key={k}><b>{k}</b><span>{v}</span></div>)}</div>))
       case "whoami":
-        return push(echo, out(<>sina <span className="sh-dim">(@x0sina)</span> — a TypeScript developer building interfaces for a freer internet.</>))
+        return push(echo, out(<>x0sina <span className="sh-dim">(@x0sina)</span> — a TypeScript developer building interfaces for a freer internet.</>))
       case "ls": case "ll": case "dir": {
         const where = sectionFor(arg || "work")
         if (arg && where !== "work") return push(echo, out(<>{sections.map(s => <span key={s.id} className="sh-dir">{s.name === "~" ? "./" : s.name + "/"}</span>)}</>))
@@ -105,9 +105,9 @@ export function Shell({ actions, autoFocus, intro = true, label = "Interactive t
         actions.close?.()
         return push(echo)
       }
-      case "pwd": return push(echo, out("/home/sina"))
+      case "pwd": return push(echo, out("/home/x0sina"))
       case "neofetch": case "fastfetch":
-        return push(echo, out(<div className="sh-neo"><b>sina@x0sina</b>{[["shell", "TypeScript"], ["focus", "interfaces · open source · network freedom"], ["toolkit", toolkit.join(", ")]].map(([k, v]) => <div key={k}><span>{k}</span>{v}</div>)}<div><span>web</span><A href={links.website}>x0sina.com</A></div></div>))
+        return push(echo, out(<div className="sh-neo"><b>x0sina@x0sina</b>{[["shell", "TypeScript"], ["focus", "interfaces · open source · network freedom"], ["toolkit", toolkit.join(", ")]].map(([k, v]) => <div key={k}><span>{k}</span>{v}</div>)}<div><span>web</span><A href={links.website}>x0sina.com</A></div></div>))
       case "theme": {
         const t = (arg || "toggle").toLowerCase()
         if (t !== "dark" && t !== "light" && t !== "toggle") return push(echo, err("theme: dark | light | toggle"))
@@ -125,7 +125,7 @@ export function Shell({ actions, autoFocus, intro = true, label = "Interactive t
       case "date": return push(echo, out(new Date().toString()))
       case "uname": return push(echo, out("x0sina 2026 TypeScript open-source"))
       case "clear": case "cls": setLines([]); return
-      case "sudo": return push(echo, err(<>sina is not in the sudoers file. You don't need root here — the source is already open.</>))
+      case "sudo": return push(echo, err(<>x0sina is not in the sudoers file. You don't need root here — the source is already open.</>))
       case "rm": return push(echo, err("rm: refusing to delete the open internet."))
       case "vim": case "vi": case "nvim": case "emacs": case "nano": return push(echo, out(<>no editor wars today. <span className="sh-dim">(:q works though)</span></>))
       case ":q": case ":wq": case "exit": case "logout": case "q":
