@@ -1,8 +1,8 @@
-<a href="https://x0sina.com"><img src="./public/assets/profile-banner.svg" alt="Sina — Interfaces for a freer internet. TypeScript, open source, and digital freedom." width="100%" /></a>
+<a href="https://x0sina.com"><img src="./public/assets/profile-banner.svg" alt="A terminal window reading: x0sina — Interfaces for a freer internet. TypeScript, open source, and digital freedom." width="100%" /></a>
 
 <br />
 
-I'm **Sina**, a TypeScript developer interested in thoughtful interfaces, open source, and network freedom. I like turning complex systems into tools that feel clear, useful, and approachable.
+I'm **x0sina**, a TypeScript developer interested in thoughtful interfaces, open source, and network freedom. I like turning complex systems into tools that feel clear, useful, and approachable.
 
 [Explore my website](https://x0sina.com) · [Say hello on Telegram](https://t.me/x0sina) · [Browse my repositories](https://github.com/x0sina?tab=repositories)
 

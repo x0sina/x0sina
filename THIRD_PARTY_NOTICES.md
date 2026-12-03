@@ -2,7 +2,7 @@
 
 ## shadcn/ui
 
-The Button component is adapted from https://github.com/shadcn-ui/ui/blob/main/apps/v4/registry/new-york-v4/ui/button.tsx. The Dialog follows the shadcn/ui composition pattern over Radix UI primitives.
+The Dialog follows the shadcn/ui composition pattern over Radix UI primitives.
 
 MIT License
 
@@ -14,6 +14,10 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+## Fonts
+
+JetBrains Mono, Martian Mono, and Instrument Serif are bundled from their Fontsource packages and are licensed under the SIL Open Font License 1.1. License texts ship in each `@fontsource` package.
+
 ## Other dependencies and images
 
-React, Vite, Tailwind CSS, Radix UI, Lucide, class-variance-authority, clsx, and tailwind-merge retain their respective licenses in the installed packages. The PasarGuard subscription screenshot is credited to its source project in `CONTENT_SOURCES.md` and in the project detail dialog. Project names and assets belong to their respective owners.
+React, Vite, Tailwind CSS, Radix UI, Lucide, clsx, and tailwind-merge retain their respective licenses in the installed packages. The PasarGuard subscription screenshot is credited to its source project in `CONTENT_SOURCES.md` and in the project detail dialog. Project names and assets belong to their respective owners.
